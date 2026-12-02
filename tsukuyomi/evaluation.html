@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>评估年份推荐</title>
+    <link rel="stylesheet" href="evaluation.css">
+    <script defer src="evaluation.js"></script>
+  </head>
+  <body>
+    <h1 id="heading">评估年份推荐</h1>
+    <p id="account" hidden></p>
+    <p id="preferences" hidden></p>
+    <p id="simulation" hidden></p>
+    <details id="coverage" hidden>
+      <summary>本地片库覆盖</summary>
+      <p id="coverage-note"></p>
+      <div class="coverage-list">
+        <table>
+          <thead><tr><th>年份</th><th>稿件</th><th>UP 主</th><th>有片月</th><th>目录月</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </details>
+    <p id="status" role="status">正在读取当前页面的推荐。</p>
+    <form id="rating-form" hidden>
+      <label>评估的稿件<select id="video"></select></label>
+      <p id="date"></p>
+      <label>像不像那段时间<select id="era"></select></label>
+      <label>想不想继续看这类视频<select id="interest"></select></label>
+      <button type="submit">保存评分</button>
+    </form>
+  </body>
+</html>

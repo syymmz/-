@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "月読",
+  "description": "用年月轮盘浏览 B 站的同期投稿与年代推荐。",
+  "version": "0.80.0",
+  "icons": {
+    "16": "icons/moon-16.png",
+    "32": "icons/moon-32.png",
+    "48": "icons/moon-48.png",
+    "128": "icons/moon-128.png"
+  },
+  "permissions": ["storage"],
+  "host_permissions": ["https://api.bilibili.com/*", "https://search.bilibili.com/*"],
+  "background": {
+    "service_worker": "discovery.js"
+  },
+  "content_scripts": [{
+    "matches": ["https://www.bilibili.com/*"],
+    "js": ["catalog.js", "taxonomy.js", "era-chains.js", "keywords.js", "weekly-index.js", "history-landmarks.js", "archive-covers.js", "timeline.js", "history-2020-06.js", "history.js", "media.js", "interest-profile.js", "recommend.js", "playback.js", "ui-eras.js", "date-dial.js", "content.js"],
+    "css": ["content.css"]
+  }]
+}
